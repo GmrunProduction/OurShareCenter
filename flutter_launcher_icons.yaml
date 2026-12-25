@@ -1,0 +1,21 @@
+flutter_launcher_icons:
+  android: true
+  ios: true
+  remove_alpha_ios: true
+  image_path: "assets/images/app_icon.png"
+  min_sdk_android: 21
+
+  # สีพื้นหลังสำหรับ Android 8+ (เปลี่ยนให้ตรงกับสีพื้นหลังของ app_icon.png)
+  adaptive_icon_background: "#FFFFFF"
+  adaptive_icon_foreground: "assets/images/app_icon.png"
+
+  web:
+    generate: true
+    image_path: "assets/images/app_icon.png"
+    background_color: "#141218"
+    theme_color: "#5865F2"
+
+  windows:
+    generate: true
+    image_path: "assets/images/app_icon.png"
+    icon_size: 256 # คมชัดสุด (สูงสุด 256px)
